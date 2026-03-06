@@ -1,0 +1,1 @@
+This is my first ever Minecraft Plugin, made after learning the Java Basics. It was not at all difficult to be honest, since some syntax and a lot of logic is similar to C++. This plugin only features a /heal command, which heals the player and maxes out their hunger bar, and a welcoming message. Made purely for practice purposes and testing event handlers and command execution.
