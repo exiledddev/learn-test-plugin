@@ -1,0 +1,6 @@
+name: TestPlugin
+version: '1.0-SNAPSHOT'
+main: com.markedexiled.test.Main
+api-version: '1.21'
+commands:
+  heal:
